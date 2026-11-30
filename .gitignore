@@ -1,0 +1,24 @@
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+*.log
+
+# 构建产物
+build/
+out/
+*.tmp
