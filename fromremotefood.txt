@@ -3,3 +3,7 @@ fishing
 go biking
 pigs
 sanwiches
+
+school
+home
+city
