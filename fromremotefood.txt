@@ -4,3 +4,7 @@ go biking
 car
 bus
 train
+
+white
+yellow
+blue
