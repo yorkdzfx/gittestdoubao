@@ -1,3 +1,6 @@
-new grap
+
 fishing
 go biking
+car
+bus
+train
